@@ -1,1 +1,0 @@
-Socialmedia will support a RESTful API allowing you to send and receive requests and responses; with HTTP verbs and JSON objects in the request and response bodies. 
