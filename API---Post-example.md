@@ -11,7 +11,7 @@
             "content_type":"test/html",
             "content":"There be stuff in this content",
             "author":"author information here",
-            "categories":"["web", stuff"]",
+            "categories":"["web", "stuff"]",
             "comments":[
                 {
                     "author":"author stuff here too",
