@@ -10,12 +10,12 @@
 
 ###Posts
 
-| CALL | URL     | Description      |
-| ---- | ------- | ---------------- |
-| GET  | `/posts` | Gets all of the public posts.|
-| GET  | `/posts/<post_id>` | Gets access to a single post with id = POST_ID|
-| POST | `/posts/<post_id>` | Inserts a post with id = POST_ID|
-| PUT  | `/posts/<post_id>` | Inserts/updates a post with id = POST_ID|
+| CALL | URL     | Description      | Output Example  |
+| ---- | ------- | ---------------- | ----------------| 
+| GET  | `/posts` | Gets all of the public posts.| [Post Example](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
+| GET  | `/posts/<post_id>` | Gets access to a single post with id = POST_ID|[Post Example](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
+| POST | `/posts/<post_id>` | Inserts a post with id = POST_ID|[Post Example](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
+| PUT  | `/posts/<post_id>` | Inserts/updates a post with id = POST_ID|[Post Example](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
 
 ###Friends
 
