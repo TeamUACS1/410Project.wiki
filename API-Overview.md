@@ -21,6 +21,6 @@
 
 | CALL | URL     | Description      | Output Example  |
 | ---- | ------- | ---------------- | ----------------|
-| GET  | `/friends/<AUTHOR_ID1>/<AUTHOR_ID2>` | Checks if author1 with id = AUTHOR_ID1 is friends of author2 with id = AUTHOR_ID2.|
+| GET  | `/friends/<AUTHOR_ID1>/<AUTHOR_ID2>` | Checks if author1 with id = AUTHOR_ID1 is friends of author2 with id = AUTHOR_ID2.|[Friend](https://github.com/TeamUACS1/410Project/wiki/API---Friend-Example)|
 | GET  | `/friends/<AUTHOR_ID>` | Gets the friends of an author with id = AUTHOR_ID.|[Author](https://github.com/TeamUACS1/410Project/wiki/API---Author-Example)|
-| POST  | `/friendrequest` | makes a friend request locally (unfriending is done locally)|
+| POST  | `/friendrequest` | makes a friend request locally (unfriending is done locally)|[Friend](https://github.com/TeamUACS1/410Project/wiki/API---Friend-Example)|
