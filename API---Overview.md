@@ -2,21 +2,21 @@
 ###### Some of these calls will need authentication
 ###Author
 
-| CALL | URL     | Description      | Output Example  |
-| ---- | ------- | ---------------- | ----------------|
+| CALL | URL Endpoint| Description      | Information and Example |
+| ---- | ----------- | ---------------- | ------------------------|
 | GET  | `main/author/posts` | Gets all posts that are visible to authenticated user.|[Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)| authenticated user can see.|
-| GET  | `main/author/<AUTHOR_ID>/posts` | Gets all the posts made from author with id = AUTHOR_ID that the|[Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)| authenticated user can see.|
+| GET  | `main/author/<AUTHOR_ID>/posts` | Gets all the posts made from author with id = AUTHOR_ID that the authenticated user can see.|[Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)| |
 
 ###Posts
 
-| CALL | URL Endpoint     | Description      | Output Example  |
-| ---- | ---------------- | ---------------- | ----------------| 
+| CALL | URL Endpoint| Description      | Information and Example |
+| ---- | ---------- | ---------------- | ------------------------| 
 | GET  | `/main/getposts` | Gets all of the public posts.| [Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
 | GET  | `/main/posts/<post_id>` | Gets access to a single post with id = POST_ID|[Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
 
 ###Friends
 
-| CALL | URL     | Description      | Output Example  |
-| ---- | ------- | ---------------- | ----------------|
+| CALL | URL Endpoint| Description      | Information and Example  |
+| ---- | ----------- | ---------------- | -------------------------|
 | GET  | `main/friends/<AUTHOR_ID1>/<AUTHOR_ID2>` | Checks if author1 with id = AUTHOR_ID1 is friends of author2 with id = AUTHOR_ID2.|[Friend](https://github.com/TeamUACS1/410Project/wiki/API---Friend-Example)|
 | GET  | `main/friends/<AUTHOR_ID>` | Gets the friends of an author with id = AUTHOR_ID.|[Author](https://github.com/TeamUACS1/410Project/wiki/API---Author-Example)|
