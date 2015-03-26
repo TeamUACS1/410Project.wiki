@@ -1,7 +1,7 @@
 # Welcome to the 410Project wiki.
 
 ###Documentation:
-[Web Service API Documentation] (https://github.com/TeamUACS1/410Project/wiki/API-Documentation)
+[Web Service API Documentation] (https://github.com/TeamUACS1/410Project/wiki/API-Overview)
 
 [README] (https://github.com/TeamUACS1/410Project/blob/master/README.md)
 
