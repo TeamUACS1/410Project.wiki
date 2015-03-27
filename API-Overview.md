@@ -10,9 +10,9 @@
 ###Posts
 
 | CALL | URL Endpoint| Description      | Information and Example |
-| ---- | ---------- | ---------------- | ------------------------| 
-| GET  | `/main/getposts` | Gets all of the public posts.| [Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
-| GET  | `/main/posts/<post_id>` | Gets access to a single post with id = POST_ID|[Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
+| ---- | ----------- | ---------------- | ------------------------| 
+| GET  | `/main/getposts/` | Gets all of the public posts.| [Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
+| GET  | `/main/posts/<post_id>/` | Gets access to a single post with id = POST_ID|[Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)|
 
 ###Friends
 
