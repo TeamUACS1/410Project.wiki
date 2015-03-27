@@ -1,4 +1,4 @@
-### Example of a return of get post by ID:
+### Example of a return to get all public posts:
 ##### url: `http://cmput410project15.herokuapp.com/main/getposts/` 
 (This output may not be the most up-to-date version of the server, this is just an example)
 ##### return:
