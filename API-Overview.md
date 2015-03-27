@@ -5,7 +5,7 @@
 | CALL | URL Endpoint| Description      | Information and Example |
 | ---- | ----------- | ---------------- | ------------------------|
 | GET  | `main/author/posts` | Gets all posts that are visible to authenticated user.|[Wiki](https://github.com/TeamUACS1/410Project/wiki/API-Get-Posts-Visible-to-Current-User)| authenticated user can see.|
-| GET  | `main/author/<AUTHOR_ID>/posts` | Gets all the posts made from author with id = AUTHOR_ID that the authenticated user can see.|[Post](https://github.com/TeamUACS1/410Project/wiki/API---Post-example)| |
+| GET  | `main/author/<AUTHOR_ID>/posts` | Gets all the posts made from author with id = AUTHOR_ID that the authenticated user can see.|[Wiki](https://github.com/TeamUACS1/410Project/wiki/API-Get-Posts-From-Author-ID)| |
 
 ###Posts
 
