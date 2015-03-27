@@ -1,5 +1,6 @@
 ### Example of a return of get post by ID:
-##### url we used was: `http://cmput410project15.herokuapp.com/main/posts/03d3fa38d1bb11e4b41d4ceb427382e1/` (This exact post may not be in the most up-to-date version of the server, this is just an example)
+##### url: `http://cmput410project15.herokuapp.com/main/posts/03d3fa38d1bb11e4b41d4ceb427382e1/` (This exact post may not be in the most up-to-date version of the server, this is just an example)
+##### return:
 ```javascript
 {"posts": [
     {"origin": "",
