@@ -12,7 +12,7 @@
 | CALL | URL Endpoint| Description      | Information and Example |
 | ---- | ----------- | ---------------- | ------------------------| 
 | GET  | `/main/getposts/` | Gets all of the public posts.| [Wiki](https://github.com/TeamUACS1/410Project/wiki/API-getposts-example)|
-| GET  | `/main/posts/<post_id>/` | Gets access to a single post with id = POST_ID|[Wiki](https://github.com/TeamUACS1/410Project/wiki/API-Get-Post-By-ID)|
+| GET  | `/main/posts/<post_id>/` | Gets access to a single post with id = POST_ID|[Wiki](https://github.com/TeamUACS1/410Project/wiki/API-Get-Post-By-Post-ID)|
 
 ###Friends
 
