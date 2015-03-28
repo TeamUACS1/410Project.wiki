@@ -1,6 +1,9 @@
 All of the inserts require the quotation to be taken out when inserting.
-This follows Group4's API
+This follows Group4's API   
 If a value is entered without their database knowing the value a "500" error will be thrown  
+
+Go to http://cmput410project15.herokuapp.com/   
+Click Login   
 
 Login as 'admin' pass: 'admin'
 
