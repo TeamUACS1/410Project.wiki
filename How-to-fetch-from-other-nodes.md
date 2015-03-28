@@ -1,3 +1,7 @@
+All of the inserts require the quotation to be taken out when inserting.
+This follows Group4's API
+If a value is entered without their database knowing the value a "500" error will be thrown  
+
 Login as 'admin' pass: 'admin'
 
 Go to "Other server public posts"   
@@ -13,9 +17,6 @@ Go to "Get specific user posts"
 
 Go to "Get currently auth'ed user posts"
 - Notice the posts displayed are from the currently auth'ed user
-
-All of the inserts require the quotation to be taken out when inserting.
-This follows Group4's API
 
 Go to "Check friend status between Authors"
 - Insert "213f6df00cbe41bbb0e888a62d5780ae" in the first text field (without the quotation marks) and "40e454acecf84e7684771031c3c78751","5234a3e9c05a42a8b45735ec80cc679a","073da573c0794ddb85cfd9800dd56196", "b3a4098b5de94dd08d1672726737a27b" (without the quotation marks and separated by spaces) and press "Check"
