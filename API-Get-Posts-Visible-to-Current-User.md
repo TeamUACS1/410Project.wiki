@@ -1,6 +1,8 @@
 url: http://cmput410project15.herokuapp.com/main/author/posts
 ### Example of a return of get post visible to current author:
 ##### url: `http://cmput410project15.herokuapp.com/main/author/posts` (This example result may not be in the most up-to-date version of the server, this is just an example)
+##### curl example: curl -u user:pass http://cmput410project15.herokuapp.com/main/author/posts
+
 ##### return:
 
 ```javascript
