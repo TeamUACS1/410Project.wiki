@@ -1,7 +1,7 @@
 ### Example of a return to get all public posts:
 ##### url: `http://cmput410project15.herokuapp.com/main/getposts/` 
 (This output may not be the most up-to-date version of the server, this is just an example)
-##### curl example: curl -u user:pass http://cmput410project15.herokuapp.com/main/getposts/` 
+##### curl example: curl -u user:pass http://cmput410project15.herokuapp.com/main/getposts/
 
 ##### return:
 ```javascript
