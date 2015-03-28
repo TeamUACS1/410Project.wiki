@@ -6,4 +6,5 @@ API Design: [Design](https://github.com/TeamUACS1/410Project/blob/master/main/ap
 
 Fetching data from group 4:   
 [Group4 API](https://github.com/cntnboys/cmput410-project/blob/master/curlcomms.sh)   
-[Our API views] (https://github.com/TeamUACS1/410Project/blob/master/main/serverViews.py)
+[Our fetching view] (https://github.com/TeamUACS1/410Project/blob/master/main/serverViews.py)   
+[How to test fetching from other groups](https://github.com/TeamUACS1/410Project/wiki/How-to-fetch-from-other-nodes)
