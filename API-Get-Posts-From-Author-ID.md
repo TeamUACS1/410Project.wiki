@@ -1,6 +1,6 @@
 ### Example of a return of get post by Author ID:
 ##### url: `http://cmput410project15.herokuapp.com/main/author/9ef25d96d26711e48f434ceb427382e1/posts` (This query may not be in the most up-to-date version of the server, this is just an example)
-##### curl example: curl -u user:pass http://cmput410project15.heain/author/0/posts
+##### curl example: curl -u user:pass http://cmput410project15.herokuapp.com/main/author/0/posts
 
 ##### return:
 
