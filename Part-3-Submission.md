@@ -7,7 +7,7 @@ Test Cases:
 [Tests](https://github.com/TeamUACS1/410Project/tree/master/tests)
 
 UI:
-[CSS](https://github.com/TeamUACS1/410Project/blob/b3d068b72f1b5813cfb44894c760bce9e29d5edd/static/css/signin.css)
+[CSS](https://github.com/TeamUACS1/410Project/blob/b3d068b72f1b5813cfb44894c760bce9e29d5edd/static/css/signin.css),
 [HTML](https://github.com/TeamUACS1/410Project/tree/b3d068b72f1b5813cfb44894c760bce9e29d5edd/templates/main)
 
 Tool use:
