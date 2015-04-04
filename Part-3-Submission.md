@@ -1,1 +1,34 @@
 #### Here is some of the files that are relevant to Project Part 3:
+
+Code Base:
+[Code Repository on Github](https://github.com/TeamUACS1/410Project)
+
+Test Cases:
+[Tests](https://github.com/TeamUACS1/410Project/tree/master/tests)
+
+UI:
+[CSS](https://github.com/TeamUACS1/410Project/blob/b3d068b72f1b5813cfb44894c760bce9e29d5edd/static/css/signin.css)
+[HTML](https://github.com/TeamUACS1/410Project/tree/b3d068b72f1b5813cfb44894c760bce9e29d5edd/templates/main)
+
+Tool use:
+[GitHub](https://github.com/TeamUACS1/410Project/commits/master)
+[Issue Tracking](https://trello.com/b/JoEstWAV/user-stories)
+
+Web Service API & Documentation:
+[API Overview](https://github.com/TeamUACS1/410Project/wiki/API-Overview)
+
+Web Service Coordination:
+*Link to video goes here*
+
+Adhering to Standards:
+[Our Website URL](http://cmput410project15.herokuapp.com/main/)
+
+Design:
+[Django View's](https://github.com/TeamUACS1/410Project/tree/b3d068b72f1b5813cfb44894c760bce9e29d5edd/main)
+
+Addressing Feedback:
+* Implemented a proper UI for the website
+* Added API output examples in our API Documentation 
+* Added pages that outline our progress towards each part of the project (like this page here)
+
+Video Demo: *Link to video goes here*
