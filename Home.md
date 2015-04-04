@@ -1,4 +1,8 @@
 # Welcome to the 410Project wiki.
+
+###Wiki page for Project Part 3:
+[Project Part 3](https://github.com/TeamUACS1/410Project/wiki/Part-3-Submission)
+
 ###Wiki page for Project Part 2:
 [Project Part 2](https://github.com/TeamUACS1/410Project/wiki/Part-2-Submission)
 ###Documentation:
@@ -10,4 +14,3 @@
 [Project Description] (https://github.com/abramhindle/CMPUT404-project-socialdistribution/blob/master/project.org)
 
 [Issues] (https://trello.com/b/JoEstWAV/user-stories)  
-
