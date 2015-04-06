@@ -1,4 +1,4 @@
-### Example of a return of get post by post ID:
+### Example of a return of get all Authors:
 ##### url: `http://cmput410project15.herokuapp.com/main/author/all/` (This exact Author may not be in the most up-to-date version of the server, this is just an example)
 ##### curl example: curl -u user:pass http://cmput410project15.herokuapp.com/main/author/all/
 ##### return:
