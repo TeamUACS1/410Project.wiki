@@ -21,7 +21,7 @@ AJAX:
 [Some AJAX used for timed poll in here](https://github.com/TeamUACS1/410Project/blob/master/templates/main/show_all_entries.html)
 
 Web Service Coordination:
-*Link to video goes here*
+[API Videos](https://github.com/TeamUACS1/410Project/tree/master/Video/API%20mp4)
 
 Adhering to Standards:
 [Our Website URL](http://cmput410project15.herokuapp.com/main/)
@@ -34,4 +34,5 @@ Addressing Feedback:
 * Added API output examples in our API Documentation 
 * Added pages that outline our progress towards each part of the project (like this page here)
 
-Video Demo: *Link to video goes here*
+Video Demo:
+ [Video Demo](https://github.com/TeamUACS1/410Project/tree/master/Video/Demo%20video%20mp4)
