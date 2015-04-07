@@ -17,6 +17,9 @@ Tool use:
 Web Service API & Documentation:
 [API Overview](https://github.com/TeamUACS1/410Project/wiki/API-Overview)
 
+AJAX:
+[Some AJAX used for timed poll in here](https://github.com/TeamUACS1/410Project/blob/master/templates/main/show_all_entries.html)
+
 Web Service Coordination:
 *Link to video goes here*
 
